@@ -86,7 +86,7 @@
 @media print {
   @page {
     size: A4 portrait;
-    margin: 12mm 14mm;
+    margin: 9mm 11mm;
   }
 
   html,
@@ -112,8 +112,8 @@
     display: block !important;
   }
 
-  a {
-    color: #0f172a !important;
-    text-decoration: none !important;
+  .print-only a {
+    color: #1d4ed8 !important;
+    text-decoration: underline !important;
   }
 }
